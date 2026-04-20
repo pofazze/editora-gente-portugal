@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Seller Experience Portugal · Plano Estratégico Rosely Boschini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0705;
+  --bg-2:#120d08;
+  --bg-3:#1a1410;
+  --ink:#f6efe4;
+  --ink-dim:#c9bda8;
+  --ink-soft:#8a8072;
+  --gold:#c9a96e;
+  --gold-bright:#e8c984;
+  --bronze:#8b6f47;
+  --wine:#6b1e2e;
+  --red:#c24a54;
+  --green:#6fa87a;
+  --blue:#5a8fb8;
+  --line:rgba(201,169,110,.18);
+  --line-strong:rgba(201,169,110,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.serif{font-family:'Playfair Display',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+.container{max-width:1180px;margin:0 auto;padding:0 28px}
+.narrow{max-width:860px;margin:0 auto;padding:0 28px}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+  position:relative;padding:80px 0;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(201,169,110,.18), transparent 50%),
+    radial-gradient(ellipse at 85% 85%, rgba(90,143,184,.12), transparent 50%),
+    var(--bg);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(201,169,110,.03) 1px, transparent 1px),linear-gradient(90deg, rgba(201,169,110,.03) 1px, transparent 1px);
+  background-size:60px 60px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2}
+.badge{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;padding:10px 18px;
+  border:1px solid var(--line-strong);border-radius:999px;margin-bottom:40px;
+}
+.badge-dot{width:6px;height:6px;background:var(--gold-bright);border-radius:50%;box-shadow:0 0 12px var(--gold-bright)}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(44px,7vw,96px);font-weight:700;line-height:.98;letter-spacing:-.02em;margin-bottom:32px;
+}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:clamp(17px,1.8vw,21px);color:var(--ink-dim);max-width:720px;margin-bottom:48px;font-weight:300}
+.hero-meta{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;max-width:880px;
+  padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.hero-meta div{display:flex;flex-direction:column;gap:6px}
+.hero-meta label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--ink-soft)}
+.hero-meta strong{font-size:15px;color:var(--ink);font-weight:500;font-family:'Playfair Display',serif}
+
+/* SECTIONS */
+section{padding:110px 0;position:relative}
+.section-label{
+  font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:600;
+  margin-bottom:24px;display:flex;align-items:center;gap:14px;
+}
+.section-label::before{content:"";width:40px;height:1px;background:var(--gold)}
+h2{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,60px);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-bottom:28px}
+h2 em{font-style:italic;color:var(--gold)}
+h3{font-family:'Playfair Display',serif;font-size:clamp(22px,2.5vw,30px);font-weight:600;margin:40px 0 16px;line-height:1.2}
+h4{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:32px 0 12px}
+p{margin-bottom:18px;color:var(--ink-dim)}
+p strong{color:var(--ink);font-weight:600}
+.lead{font-size:19px;color:var(--ink);font-weight:300;line-height:1.6}
+
+/* STATS */
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:2px;background:var(--line);border:1px solid var(--line);margin:48px 0;
+}
+.stat{padding:36px 28px;background:var(--bg-2);display:flex;flex-direction:column;gap:8px}
+.stat-value{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;color:var(--gold-bright);line-height:1;letter-spacing:-.02em}
+.stat-value sub{font-size:14px;color:var(--ink-soft);font-weight:400;vertical-align:baseline;margin-left:4px;font-family:'Inter',sans-serif}
+.stat-label{font-size:12px;color:var(--ink-dim);line-height:1.4}
+
+/* CARDS */
+.card-list{display:grid;gap:20px;margin:32px 0}
+.card{
+  padding:28px 32px;
+  background:linear-gradient(180deg,var(--bg-2),var(--bg-3));
+  border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;position:relative;
+}
+.card-num{position:absolute;top:20px;right:28px;font-family:'Playfair Display',serif;font-size:48px;color:rgba(201,169,110,.15);font-weight:700;line-height:1}
+.card h5{font-family:'Playfair Display',serif;font-size:20px;font-weight:600;margin-bottom:10px;color:var(--ink);padding-right:60px}
+.card p{margin-bottom:0;font-size:15px}
+.card-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:32px 0}
+
+/* TABLE */
+.tbl{width:100%;margin:40px 0;border-collapse:collapse;font-size:13px;background:var(--bg-2);border:1px solid var(--line)}
+.tbl th,.tbl td{padding:16px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--bg-3);font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--gold);letter-spacing:.02em}
+.tbl td:first-child{font-weight:600;color:var(--ink)}
+.tbl .hl{background:rgba(201,169,110,.08)!important}
+.tbl .hl td:first-child{color:var(--gold-bright)}
+
+/* BUDGET CENARIOS */
+.cenarios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:40px 0}
+.cenario{
+  padding:36px 32px;background:linear-gradient(180deg,var(--bg-2),var(--bg-3));
+  border:1px solid var(--line);border-radius:4px;
+}
+.cenario.featured{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold-bright) inset, 0 30px 60px rgba(201,169,110,.1)}
+.cenario-tag{
+  font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:600;
+  color:var(--gold);margin-bottom:14px;
+}
+.cenario.featured .cenario-tag{color:var(--gold-bright)}
+.cenario-sweet{
+  display:inline-block;padding:4px 10px;margin-bottom:14px;
+  background:var(--gold);color:var(--bg);font-size:10px;letter-spacing:.25em;
+  text-transform:uppercase;font-weight:700;border-radius:2px;
+}
+.cenario h4{margin:0 0 6px;color:var(--ink);font-family:'Playfair Display',serif;font-size:28px;font-weight:600;text-transform:none;letter-spacing:-.01em}
+.cenario-people{font-size:13px;color:var(--ink-soft);margin-bottom:24px}
+.cenario-price{font-family:'Playfair Display',serif;font-size:42px;color:var(--gold-bright);font-weight:700;line-height:1;margin-bottom:4px}
+.cenario-price-brl{font-size:14px;color:var(--ink-soft);margin-bottom:28px}
+.cenario ul{list-style:none;padding:0}
+.cenario li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink-dim);display:flex;justify-content:space-between;gap:16px}
+.cenario li:last-child{border-bottom:none}
+.cenario li span{color:var(--gold);font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.cenario-total{
+  margin-top:20px;padding-top:20px;border-top:2px solid var(--gold);
+  font-family:'Playfair Display',serif;font-size:22px;color:var(--ink);font-weight:600;
+  display:flex;justify-content:space-between;
+}
+
+/* TIMELINE */
+.timeline{margin:40px 0;position:relative}
+.timeline::before{content:"";position:absolute;left:130px;top:0;bottom:0;width:1px;background:var(--line)}
+.month{
+  display:grid;grid-template-columns:110px 1fr;gap:40px;
+  padding:28px 0;align-items:start;position:relative;
+}
+.month::before{content:"";position:absolute;left:126px;top:36px;width:9px;height:9px;background:var(--gold);border-radius:50%;box-shadow:0 0 0 4px var(--bg)}
+.month-label{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold);letter-spacing:.1em;padding-top:6px}
+.month-content{padding-left:40px}
+.month-content h5{font-family:'Playfair Display',serif;font-size:22px;color:var(--ink);margin-bottom:10px;font-weight:600}
+.month-content ul{list-style:none;padding:0}
+.month-content li{padding:6px 0 6px 18px;font-size:14px;color:var(--ink-dim);position:relative}
+.month-content li::before{content:"→";position:absolute;left:0;color:var(--gold)}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:32px 0}
+.col{padding:32px;background:var(--bg-2);border:1px solid var(--line);border-radius:2px}
+.col h4{margin-top:0;color:var(--gold)}
+.col ul{list-style:none;padding:0}
+.col li{padding:10px 0 10px 20px;border-bottom:1px solid var(--line);position:relative;font-size:14px;color:var(--ink-dim)}
+.col li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+.col li:last-child{border-bottom:none}
+
+/* EQUIPE */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:32px 0}
+.team-card{
+  padding:28px;background:linear-gradient(180deg,var(--bg-2),var(--bg-3));
+  border:1px solid var(--line);border-radius:2px;
+}
+.team-role{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px}
+.team-card h5{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.team-cost{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--gold-bright);margin-bottom:12px}
+.team-card p{font-size:13px;margin:0}
+
+/* PROGRAMA */
+.programa-dia{margin:40px 0;padding:40px 36px;background:linear-gradient(180deg,var(--bg-3),var(--bg-2));border:1px solid var(--line);border-radius:4px;border-top:3px solid var(--gold)}
+.programa-dia h3{margin-top:0}
+.programa-slot{display:grid;grid-template-columns:120px 1fr;gap:28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.programa-slot:last-child{border-bottom:none}
+.programa-time{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--gold);letter-spacing:.05em;padding-top:4px}
+.programa-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.programa-desc{font-size:13px;color:var(--ink-soft);line-height:1.5}
+
+/* QUOTE */
+.quote-block{
+  padding:40px 44px;margin:40px 0;border-left:3px solid var(--gold);
+  background:linear-gradient(90deg,rgba(201,169,110,.06),transparent);
+  font-family:'Playfair Display',serif;font-size:24px;font-style:italic;color:var(--ink);line-height:1.35;
+}
+.quote-block cite{display:block;font-size:12px;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:24px;font-family:'Inter',sans-serif}
+
+/* ROI BAR */
+.roi-wrap{margin:40px 0}
+.roi-row{display:grid;grid-template-columns:200px 1fr 140px;gap:20px;padding:14px 0;align-items:center;border-bottom:1px solid var(--line)}
+.roi-label{font-size:14px;color:var(--ink)}
+.roi-bar{height:8px;background:var(--bg-3);border-radius:4px;overflow:hidden}
+.roi-fill{height:100%;background:linear-gradient(90deg,var(--bronze),var(--gold),var(--gold-bright));border-radius:4px}
+.roi-val{font-family:'Playfair Display',serif;font-size:18px;color:var(--gold-bright);text-align:right;font-weight:600}
+
+/* NAV */
+nav.tocnav{
+  position:fixed;top:20px;right:20px;z-index:50;
+  background:rgba(10,7,5,.85);backdrop-filter:blur(12px);
+  border:1px solid var(--line);border-radius:2px;padding:8px 18px;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;
+}
+
+/* DIVIDER */
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:80px 0;opacity:.4}
+
+/* FOOTER */
+footer{padding:80px 0 60px;background:var(--bg-2);border-top:1px solid var(--line)}
+.sources-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px 30px;margin-top:24px}
+.sources-grid a{color:var(--ink-soft);text-decoration:none;font-size:12px;padding:4px 0;display:block;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.sources-grid a:hover{color:var(--gold);border-color:var(--line)}
+
+@media(max-width:900px){
+  .cenarios-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .timeline::before{left:16px}
+  .month{grid-template-columns:1fr;gap:8px}
+  .month::before{display:none}
+  .month-content{padding-left:0}
+  .programa-slot{grid-template-columns:1fr;gap:4px}
+  .roi-row{grid-template-columns:1fr;gap:8px}
+  .roi-val{text-align:left;font-size:16px}
+  nav.tocnav{display:none}
+  .tbl{font-size:11px;display:block;overflow-x:auto}
+}
+</style>
+</head>
+<body>
+
+<nav class="tocnav">BSE Portugal · Óbidos · Out 2026</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-inner">
+    <div class="badge"><span class="badge-dot"></span>Plano Estratégico · FÓLIO 2026 + BSE Portugal</div>
+    <h1>De <em>Óbidos</em> para<br>o mundo lusófono.</h1>
+    <p class="hero-sub">Plano integrado para a Editora Gente participar do FÓLIO 2026 (Festival Literário Internacional de Óbidos) e produzir em paralelo a primeira edição do <strong>Best Seller Experience Portugal</strong> — evento premium de 2 dias, 220 autores/executivos, venue 5★ em Óbidos, com transmissão para o Brasil.</p>
+    <div class="hero-meta">
+      <div><label>Evento âncora</label><strong>FÓLIO · 8-18 outubro 2026</strong></div>
+      <div><label>BSE Portugal</label><strong>15-17 outubro 2026</strong></div>
+      <div><label>Cenário recomendado</label><strong>Médio · 220 pessoas</strong></div>
+      <div><label>Orçamento total</label><strong>€415 mil · R$ 2,5 milhões</strong></div>
+    </div>
+  </div>
+</header>
+
+<!-- CONTEXTO -->
+<section>
+  <div class="container">
+    <div class="section-label">Abertura · A tese</div>
+    <h2>Por que <em>agora</em>, e por que <em>Óbidos</em>.</h2>
+    <p class="lead">A Rosely já esgotou duas edições do Best Seller Experience em São Paulo. A pergunta não é se o evento escala — é para onde. A resposta, em 2026, não é o Rio. É Lisboa. E o caminho de entrada é Óbidos.</p>
+
+    <div class="card-grid-3">
+      <div class="card"><h5>1. Janela de mercado aberta</h5><p>Portugal vendeu <strong>14,8 milhões de livros em 2025</strong> (€217 M) — crescimento de 7% ao ano, não-ficção +5,9%. Ticket médio €14,66 (~R$ 90) contra R$ 45 no Brasil. <strong>Margem dobrada, concorrência rarefeita.</strong></p></div>
+      <div class="card"><h5>2. Base de leitor qualificada</h5><p>76% dos portugueses leu ao menos 1 livro em 2024. Faixa 25-34 anos (core ICP da Imersão) lê <strong>91%</strong>. Audiência já formada, não precisa ser construída.</p></div>
+      <div class="card"><h5>3. FÓLIO é o cavalo de Troia</h5><p>Festival Literário Internacional de Óbidos — 11ª edição em 2026, 100 mil+ visitantes, curadoria municipal, UNESCO Cidade Literária. Entrar pelo FÓLIO é chegar com <strong>chancela institucional grátis</strong>.</p></div>
+    </div>
+
+    <div class="card-grid-3">
+      <div class="card"><h5>4. Paulo Vieira já abriu a porta</h5><p>"O Poder da Autorresponsabilidade" está na <strong>Wook · Bertrand · FNAC.pt</strong>, distribuído pela Plenitude Portugal. Febracis tem filial em Lisboa. Há mercado pronto aguardando presença institucional da editora.</p></div>
+      <div class="card"><h5>5. Zero concorrência no modelo</h5><p>Nenhuma editora portuguesa tem "Imersão Best-Seller" ou evento equivalente. Porto Editora, LeYa, Presença operam modelo tradicional. <strong>A Rosely entra como categoria nova em território virgem.</strong></p></div>
+      <div class="card"><h5>6. Timing perfeito · IA Sem Pânico</h5><p>Livro lança no Brasil em maio/2026. Até outubro — timing ideal para edição portuguesa. O evento em Óbidos pode ser o <strong>ato de consagração internacional da obra</strong>.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- FÓLIO -->
+<section>
+  <div class="container">
+    <div class="section-label">Cavalo de Troia · FÓLIO 2026</div>
+    <h2>O festival que <em>abre a porta</em>.</h2>
+    <p class="lead">FÓLIO — Festival Literário Internacional de Óbidos. 11ª edição, 8 a 18 de outubro de 2026, tema "Para Além da Pele". Organização da Câmara Municipal de Óbidos com Ler Devagar, Fundação INATEL, Óbidos Criativa e Instituto Politécnico de Leiria. Apoio do Turismo de Portugal.</p>
+
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-value">100k+</div><div class="stat-label">Visitantes em 2024 (recorde histórico)</div></div>
+      <div class="stat"><div class="stat-value">600+</div><div class="stat-label">Atividades programadas · 27 exposições</div></div>
+      <div class="stat"><div class="stat-value">11</div><div class="stat-label">Dias de festival · 8 a 18 de outubro</div></div>
+      <div class="stat"><div class="stat-value">UNESCO</div><div class="stat-label">Óbidos · Cidade Criativa da Literatura desde 2015</div></div>
+    </div>
+
+    <h3>Os 5 capítulos da programação</h3>
+    <div class="card-grid-3">
+      <div class="card"><h5>FÓLIO Autores / Mais</h5><p>Mesas de autor, debates, lançamentos, masterclasses. <strong>É aqui que a Rosely entra</strong> — propondo mesa curada sobre "best-sellers brasileiros" com Paulo Vieira ou outro autor da casa.</p></div>
+      <div class="card"><h5>FÓLIO Educa</h5><p>Programa pedagógico com escolas. Contingente brasileiro presente em 2025. Janela para levar autores educativos da Gente (Içami Tiba, Luciana Brites).</p></div>
+      <div class="card"><h5>FÓLIO Ilustra</h5><p>Ilustradores, Mercado do Objeto Inquieto, Feira de Autor (PIM!). Interessante para edições ilustradas / infantis da editora.</p></div>
+      <div class="card"><h5>FÓLIO Bohemia</h5><p>Concertos, performances, poesia. Momento de presença institucional, não de agenda comercial.</p></div>
+      <div class="card"><h5>FÓLIO Folia</h5><p>Exposições, espetáculos, programa cultural de rua. Onde o público massivo circula.</p></div>
+      <div class="card"><h5>Livrarias oficiais</h5><p>Livraria de Santiago (ex-igreja sec. XII), Livraria do Mercado, Casa José Saramago, Livraria do Literary Man — <strong>11 livrarias da Rede Literária</strong>. Sessões de autógrafos são hero moments.</p></div>
+    </div>
+
+    <h3>Porta de entrada — o jogo institucional</h3>
+    <p>O modelo FÓLIO <strong>não é feira de negócios</strong> (não há stand pago como Frankfurt/Bologna). A participação se dá por <strong>curadoria</strong> — submissão via Câmara Municipal. Deadline crítico: <strong>junho/julho 2026</strong>, antes da curadoria fechar.</p>
+
+    <div class="two-col">
+      <div class="col">
+        <h4>Estratégia de entrada</h4>
+        <ul>
+          <li>E-mail oficial: <strong>cultura@cm-obidos.pt</strong></li>
+          <li>Propor mesa: "40 anos de Editora Gente — best-sellers que transformam"</li>
+          <li>Convidar Paulo Vieira (já em PT), mais 1 autor impactante</li>
+          <li>Patrocinar sessão como "FÓLIO Mais" (co-branding)</li>
+          <li>Orçamento FÓLIO isolado: <strong>€15-30 mil</strong></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Contatos operacionais</h4>
+        <ul>
+          <li>Geral: cultura@cm-obidos.pt</li>
+          <li>Turismo: posto.turismo@cm-obidos.pt · +351 262 959 231</li>
+          <li>Ler Devagar (livreiro oficial): obidos@lerdevagar.com</li>
+          <li>FÓLIO Educa: inscreve_folioeduca@foliofestival.com</li>
+          <li>Site oficial: foliofestival.pt</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      Entrar pelo FÓLIO é sentar à mesa que a Câmara Municipal de Óbidos, o Turismo de Portugal e 60 editoras portuguesas já montaram. A Rosely leva a cadeira. O couvert é de graça.
+      <cite>— Leitura estratégica</cite>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- BSE PORTUGAL CONCEITO -->
+<section>
+  <div class="container">
+    <div class="section-label">O evento · Best Seller Experience Portugal</div>
+    <h2>15 a 17 de <em>outubro de 2026</em>. Em paralelo ao FÓLIO.</h2>
+    <p class="lead">Formato de 3 dias (quinta, sexta, sábado) encavalado no segundo fim de semana do FÓLIO. Operação independente, marca própria, mas fluxo humano compartilhado com o festival — os autores brasileiros já estarão em território, o público executivo já estará em Óbidos.</p>
+
+    <div class="programa-dia">
+      <h3>Dia 1 · Quinta, 15 de outubro · Receptivo + Welcome</h3>
+      <div class="programa-slot"><div class="programa-time">14h30</div><div><div class="programa-title">Check-in · Royal Óbidos Evolutee Hotel (5★)</div><div class="programa-desc">Transfer coletivo Lisboa → Óbidos (bus 50 lugares). Recepção de boas-vindas com welcome cocktail.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">17h</div><div><div class="programa-title">Visita guiada · Vila Histórica de Óbidos + Livraria de Santiago</div><div class="programa-desc">Imersão cultural. Rosely conduz grupo pela Rede Literária (11 livrarias), culminando na Livraria de Santiago (ex-igreja séc. XII).</div></div></div>
+      <div class="programa-slot"><div class="programa-time">20h</div><div><div class="programa-title">Jantar de abertura · Pousada do Castelo de Óbidos</div><div class="programa-desc">Grupo VIP · 40 convidados premium · jantar dentro do castelo medieval. Apresentação da metodologia Best-Seller.</div></div></div>
+    </div>
+
+    <div class="programa-dia">
+      <h3>Dia 2 · Sexta, 16 de outubro · Masterclass + Painéis</h3>
+      <div class="programa-slot"><div class="programa-time">09h</div><div><div class="programa-title">Abertura oficial · Royal Óbidos Evolutee · Plenária 220 pessoas</div><div class="programa-desc">Rosely abre com "35 anos editando best-sellers — o que muda quando atravessa o Atlântico". Discurso institucional.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">10h30</div><div><div class="programa-title">Masterclass · O método em 5 atos</div><div class="programa-desc">Rosely conduz sessão de 90min sobre o framework completo: Ideia Genial · Autor Protagonista · Imersão de 4 dias · Pré-venda · Pós-lançamento.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">12h30</div><div><div class="programa-title">Almoço · Networking high-end</div><div class="programa-desc">Mesas de 10, matchmaking pré-definido entre autores BR e editores PT.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">14h30</div><div><div class="programa-title">Painel 1 · Literatura brasileira em Portugal</div><div class="programa-desc">Rosely + representante LeYa/Presença + José Rodrigues dos Santos. Moderação PublishNews.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">16h</div><div><div class="programa-title">Painel 2 · IA e o futuro do livro (com pré-venda IA Sem Pânico)</div><div class="programa-desc">Rosely + autor português de tecnologia + convidado surpresa. Encerra com lançamento oficial PT do livro.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">17h30</div><div><div class="programa-title">Keynote · Paulo Vieira · "Autorresponsabilidade atravessa fronteiras"</div><div class="programa-desc">Palestra de 60min, já em PT pela Plenitude Distribuidora, sessão de autógrafos na sequência.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">19h30</div><div><div class="programa-title">Sessão de autógrafos · Livraria de Santiago</div><div class="programa-desc">Hero shot do evento · foto institucional. Transferência em bloco com BookTokers PT convidados.</div></div></div>
+    </div>
+
+    <div class="programa-dia">
+      <h3>Dia 3 · Sábado, 17 de outubro · Jantar de gala + FÓLIO</h3>
+      <div class="programa-slot"><div class="programa-time">10h</div><div><div class="programa-title">Mentoria em grupo · The Literary Man Hotel</div><div class="programa-desc">Grupo reduzido VIP (50 pax). Rosely + equipe editorial Gente analisam 15 propostas de livro ao vivo · replica "Imersão 4 dias" em versão condensada.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">13h</div><div><div class="programa-title">Almoço livre · agenda FÓLIO</div><div class="programa-desc">Participantes aproveitam programação do festival · mesas paralelas · circulação Vila Literária.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">16h</div><div><div class="programa-title">Mesa oficial FÓLIO · "40 anos editando autor brasileiro"</div><div class="programa-desc">Rosely + Paulo Vieira + mediador português. Curadoria institucional FÓLIO. Público amplo, 300+ pax.</div></div></div>
+      <div class="programa-slot"><div class="programa-time">20h</div><div><div class="programa-title">Jantar de gala · encerramento premium</div><div class="programa-desc">Pátio da Galé (Lisboa · 1h de transfer com wine tasting) OU Pousada do Castelo (manter em Óbidos). 220 convidados · tasting de vinhos do Oeste · discurso de encerramento · anúncio de edição 2027.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- VENUES -->
+<section>
+  <div class="container">
+    <div class="section-label">Venues · A arquitetura do evento</div>
+    <h2>Três palcos em <em>Óbidos</em>.</h2>
+    <p class="lead">O teto natural de capacidade em Óbidos dentro da vila murada é de 120-200 pessoas. Para plenária grande, o único venue 5★ com capacidade é o Royal Óbidos Evolutee (até 360 em teatro). A arquitetura ótima combina três espaços com papéis distintos.</p>
+
+    <div style="overflow-x:auto">
+    <table class="tbl">
+      <thead><tr><th>Venue</th><th>Função no evento</th><th>Capacidade</th><th>Por quê</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>Royal Óbidos Evolutee Hotel 5★</td><td>Plenária principal · 2 dias</td><td>360 pax</td><td>Único 5★ com capacidade, 6 salas modulares, luz natural, isolamento acústico · referência máxima da região</td></tr>
+        <tr class="hl"><td>The Literary Man Óbidos Hotel</td><td>Masterclass íntima · mentoria VIP</td><td>120 + 36 pax</td><td>Maior hotel-livraria do mundo · ex-convento séc. XIX · 27 quartos temáticos · narrativa editorial impossível de replicar</td></tr>
+        <tr class="hl"><td>Livraria de Santiago</td><td>Sessão de autógrafos · hero moment</td><td>50-80 pax</td><td>Livraria dentro de igreja do séc. XII · ícone absoluto da Vila Literária · gestão Ler Devagar</td></tr>
+        <tr><td>Pousada do Castelo de Óbidos</td><td>Jantar VIP · 40 convidados</td><td>25 interno / 60 externo</td><td>Pousada dentro do castelo medieval · gestão Pestana · catering próprio · foto institucional de capa</td></tr>
+        <tr><td>Casa da Música de Óbidos</td><td>Plano B plenária · pública</td><td>~250 pax</td><td>Auditório municipal · desconto institucional via Câmara possível (cultura@cm-obidos.pt) · som e luz profissionais</td></tr>
+        <tr><td>Pátio da Galé (Lisboa)</td><td>Jantar de gala · encerramento premium</td><td>600 sentados · 2.000 coquetel</td><td>Frente ao Tejo · 1.500m² · para cenário premium de encerramento com fluxo para voo de retorno</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="quote-block">
+      Óbidos tem teto de 360 pessoas. Isso não é limitação — é exclusividade. Um evento de 220 convidados num venue 5★ medieval é Davos com literatura. Difícil precificar.
+      <cite>— Leitura do tabuleiro</cite>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- EQUIPE -->
+<section>
+  <div class="container">
+    <div class="section-label">Pessoas · Equipe operacional</div>
+    <h2>Quem <em>executa</em>.</h2>
+    <p class="lead">Modelo recomendado: operar via produtora portuguesa licenciada (ADN Eventos, DM Events ou P21 Eventos). Zero risco fiscal para a Editora Gente, zero overhead de abertura de empresa em Portugal. A equipe mista combina núcleo Brasil (Rosely + 3-4 pessoas-chave) com execução 100% portuguesa.</p>
+
+    <h3>Núcleo Editora Gente · Brasil (8 pessoas)</h3>
+    <div class="team-grid">
+      <div class="team-card"><div class="team-role">Liderança</div><h5>Rosely Boschini</h5><div class="team-cost">Anfitriã · sem custo direto</div><p>CEO e rosto do evento. Keynote de abertura, masterclass de 90min, mentoria em grupo, jantar VIP.</p></div>
+      <div class="team-card"><div class="team-role">Direção executiva</div><h5>Gerente de Projeto BR</h5><div class="team-cost">Equipe interna · 6 meses dedicação parcial</div><p>Ponte com a produtora PT, cronograma mestre, gestão de contratos BR, aprovações.</p></div>
+      <div class="team-card"><div class="team-role">Comercial</div><h5>Head de Vendas / Patrocínio</h5><div class="team-cost">Equipe interna + comissão</div><p>Captação de patrocínio (meta €150k em 1 cota master), venda de ingresso BR, parcerias estratégicas.</p></div>
+      <div class="team-card"><div class="team-role">Marketing</div><h5>Head de Marketing Evento</h5><div class="team-cost">Equipe interna</div><p>Campanhas BR + PT, gestão agência criativa, lançamento IA Sem Pânico casado ao evento.</p></div>
+      <div class="team-card"><div class="team-role">Editorial</div><h5>Editor Senior</h5><div class="team-cost">Equipe interna</div><p>Curadoria de autores convidados, preparação de pitch para Lua de Papel/Presença, matchmaking BR↔PT.</p></div>
+      <div class="team-card"><div class="team-role">Conteúdo</div><h5>Produtor de Copy</h5><div class="team-cost">Equipe interna + freelance</div><p>Script das palestras, roteiros para BookTokers, material de imprensa, podcasts do evento.</p></div>
+      <div class="team-card"><div class="team-role">Logística</div><h5>Assistente Executivo</h5><div class="team-cost">Equipe interna</div><p>Viagens de autores BR, contratos, hospedagem, agenda Rosely em território PT.</p></div>
+      <div class="team-card"><div class="team-role">Social media</div><h5>Community + Stories</h5><div class="team-cost">Equipe interna + influencers</div><p>Cobertura IG Rosely + @editoragente · captura conteúdo ao vivo · 30 reels pós-evento · broadcast channel.</p></div>
+    </div>
+
+    <h3>Operação Portugal · Produtora key-in-hand (terceirizado)</h3>
+    <div class="team-grid">
+      <div class="team-card"><div class="team-role">Produção local</div><h5>Produtora · DM Events / ADN / P21</h5><div class="team-cost">€60.000 key-in-hand</div><p>Gestão completa de venues, fornecedores, equipe técnica, catering, hospedagem, transfers. Operador fiscal NF PT.</p></div>
+      <div class="team-card"><div class="team-role">Técnico</div><h5>Equipe AV · 8 pessoas</h5><div class="team-cost">Incluso produção</div><p>Som, luz, projeção, gravação multicâmera, streaming profissional · via Digital Azul ou Memorizarte.</p></div>
+      <div class="team-card"><div class="team-role">Tradução</div><h5>Dupla de Intérpretes BR↔PT</h5><div class="team-cost">€9.000 · 2 dias</div><p>Via AP Portugal · cabine insonorizada · para painéis técnicos onde ritmo/sotaque atrapalha.</p></div>
+      <div class="team-card"><div class="team-role">Cenografia</div><h5>Europalco · Stand</h5><div class="team-cost">€25.000</div><p>Cenografia de palco, sinalização, ativação de marca Editora Gente · padrão Harvard/Davos.</p></div>
+      <div class="team-card"><div class="team-role">Catering</div><h5>Chef + brigada 30</h5><div class="team-cost">€58.000 · 3 dias</div><p>4 coffee breaks + 2 almoços + 1 jantar gala + welcome cocktail · curadoria regional (vinhos Oeste).</p></div>
+      <div class="team-card"><div class="team-role">Recepção</div><h5>Hostesses + Segurança</h5><div class="team-cost">€8.000 · 3 dias</div><p>Equipe bilíngue PT/EN · credenciamento · concierge · segurança discreta venues.</p></div>
+      <div class="team-card"><div class="team-role">Assessoria</div><h5>RP Portugal + Brasil</h5><div class="team-cost">€15.000</div><p>Press release, entrevistas, cobertura PublishNews BR + jornais PT (Público, DN, Observador).</p></div>
+      <div class="team-card"><div class="team-role">Transportes</div><h5>Frota dedicada · 3 dias</h5><div class="team-cost">€5.000</div><p>2 ônibus 50 lugares Lisboa↔Óbidos + van executiva + transfer aeroporto VIPs.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- ORÇAMENTO -->
+<section>
+  <div class="container">
+    <div class="section-label">Investimento · 3 cenários</div>
+    <h2>Orçamento em <em>euros e reais</em>.</h2>
+    <p class="lead">Três cenários calibrados para diferentes apetites de risco. Câmbio referência: €1 = R$ 6,00 (abril 2026). Todos incluem produção key-in-hand, venues, catering, hospedagem, tradução, cachês, voos de palestrantes, material e contingência. Cenário Médio é o <strong>sweet spot</strong> para primeira edição.</p>
+
+    <div class="cenarios-grid">
+      <!-- CENÁRIO ECONÔMICO -->
+      <div class="cenario">
+        <div class="cenario-tag">Cenário 1 · Econômico</div>
+        <h4>Primeira prova</h4>
+        <div class="cenario-people">150 pessoas · Literary Man + Casa da Música</div>
+        <div class="cenario-price">€146 mil</div>
+        <div class="cenario-price-brl">~R$ 875 mil</div>
+        <ul>
+          <li>Venues 3 espaços<span>€12k</span></li>
+          <li>Catering 150 pax<span>€28,5k</span></li>
+          <li>Hospedagem 30 VIP<span>€20k</span></li>
+          <li>Transfer + bus<span>€2,5k</span></li>
+          <li>Gravação + foto<span>€6k</span></li>
+          <li>Streaming<span>€3,5k</span></li>
+          <li>Tradução simultânea<span>€5k</span></li>
+          <li>Produção local<span>€25k</span></li>
+          <li>Cachês 3 PT + 4 BookTokers<span>€25k</span></li>
+          <li>Material/brindes<span>€2,3k</span></li>
+          <li>Segurança<span>€3k</span></li>
+          <li>Contingência 10%<span>€13,3k</span></li>
+        </ul>
+        <div class="cenario-total"><span>Total</span><span>€146k</span></div>
+      </div>
+
+      <!-- CENÁRIO MÉDIO -->
+      <div class="cenario featured">
+        <div class="cenario-sweet">Sweet spot · Recomendado</div>
+        <h4>Edição inaugural premium</h4>
+        <div class="cenario-people">220 pessoas · Royal Evolutee + Literary Man + Livraria Santiago + jantar Pousada do Castelo</div>
+        <div class="cenario-price">€415 mil</div>
+        <div class="cenario-price-brl">~R$ 2,5 milhões</div>
+        <ul>
+          <li>Venues 3 espaços 2 dias<span>€28k</span></li>
+          <li>Catering + jantar Pousada<span>€58k</span></li>
+          <li>Hospedagem 65 pax<span>€42k</span></li>
+          <li>Transfer 2 ônibus<span>€5k</span></li>
+          <li>Gravação multicâmera<span>€12k</span></li>
+          <li>Streaming profissional<span>€7k</span></li>
+          <li>Tradução simultânea 2 cabines<span>€9k</span></li>
+          <li>Produção ADN/DM<span>€60k</span></li>
+          <li>Cachês (JRS top + 3 mid + 6 BookTokers + 1 BR)<span>€90k</span></li>
+          <li>Voos + hospedagem palestrantes<span>€20k</span></li>
+          <li>Material premium<span>€7,7k</span></li>
+          <li>Segurança<span>€8k</span></li>
+          <li>Cenografia Europalco<span>€25k</span></li>
+          <li>Contingência 12%<span>€43,3k</span></li>
+        </ul>
+        <div class="cenario-total"><span>Total</span><span>€415k</span></div>
+      </div>
+
+      <!-- CENÁRIO PREMIUM -->
+      <div class="cenario">
+        <div class="cenario-tag">Cenário 3 · Premium</div>
+        <h4>Padrão Davos literário</h4>
+        <div class="cenario-people">300 pessoas · Evolutee + Literary Man + Livraria Santiago + jantar gala Pátio da Galé Lisboa</div>
+        <div class="cenario-price">€1,128 mi</div>
+        <div class="cenario-price-brl">~R$ 6,77 milhões</div>
+        <ul>
+          <li>Venues Óbidos + Pátio Galé<span>€70k</span></li>
+          <li>Catering premium + jantar Galé<span>€115k</span></li>
+          <li>Hospedagem 105 pax 4 noites<span>€95k</span></li>
+          <li>Frota 4 dias<span>€18k</span></li>
+          <li>Broadcast 5 câmeras + drone<span>€35k</span></li>
+          <li>Tradução 2 cabines 3 dias<span>€14k</span></li>
+          <li>Produção premium<span>€120k</span></li>
+          <li>Cachês (Fábio Melo top + JRS + MRP + Markl + 2 BR + 8 BookTokers)<span>€280k</span></li>
+          <li>Voos executiva palestrantes<span>€60k</span></li>
+          <li>Cenografia cinematográfica<span>€65k</span></li>
+          <li>Material luxury<span>€24k</span></li>
+          <li>Concierge + segurança<span>€18k</span></li>
+          <li>Receptivo cultural<span>€22k</span></li>
+          <li>Assessoria imprensa PT+BR<span>€25k</span></li>
+          <li>Contingência 15%<span>€147k</span></li>
+        </ul>
+        <div class="cenario-total"><span>Total</span><span>€1,128mi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- ROI -->
+<section>
+  <div class="container">
+    <div class="section-label">Retorno · Como o investimento se paga</div>
+    <h2>A receita do <em>cenário médio</em>.</h2>
+    <p class="lead">Premissa: cenário sweet spot (€415k · R$ 2,5M), 220 pax. O evento em si não precisa dar lucro no fluxo de caixa — o ROI real está nos três vetores que ele desbloqueia: lançamento do IA Sem Pânico em PT, venda da Imersão para ICP lusófono (BR+PT), e fechamento de contratos editoriais.</p>
+
+    <h3>Receitas diretas do evento</h3>
+    <div style="overflow-x:auto">
+    <table class="tbl">
+      <thead><tr><th>Fonte</th><th>Premissa</th><th>Receita</th></tr></thead>
+      <tbody>
+        <tr><td>Ingresso Premium PT (€1.500)</td><td>50 pax</td><td>€75.000</td></tr>
+        <tr><td>Ingresso Executivo PT (€800)</td><td>80 pax</td><td>€64.000</td></tr>
+        <tr><td>Ingresso Premium BR (R$ 12.000)</td><td>40 pax</td><td>€80.000</td></tr>
+        <tr><td>Ingresso Executivo BR (R$ 6.000)</td><td>40 pax</td><td>€40.000</td></tr>
+        <tr><td>Mentoria VIP (€3.500 pax)</td><td>10 pax · sessão 50pax total</td><td>€35.000</td></tr>
+        <tr><td>Patrocínio master · 1 cota (TAP / Itaú / Hotmart)</td><td>1</td><td>€150.000</td></tr>
+        <tr><td>Patrocínio secundário (3 cotas €40k)</td><td>3</td><td>€120.000</td></tr>
+        <tr><td>Venda de livros (Paulo Vieira + IA Sem Pânico)</td><td>400 exemplares · ticket €20</td><td>€8.000</td></tr>
+        <tr class="hl"><td><strong>Total receita direta</strong></td><td>—</td><td><strong>€572.000</strong></td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="margin-top:16px"><strong>Margem direta do evento:</strong> €572k − €415k = <strong>€157k lucro operacional</strong> (R$ 940k) · ROI 38%.</p>
+
+    <h3>Receitas indiretas nos 12 meses seguintes</h3>
+    <div class="roi-wrap">
+      <div class="roi-row"><div class="roi-label">Turma 18 Imersão com lead IG+evento PT</div><div class="roi-bar"><div class="roi-fill" style="width:85%"></div></div><div class="roi-val">R$ 1,5M</div></div>
+      <div class="roi-row"><div class="roi-label">Pré-venda IA Sem Pânico PT (3 mil exemplares)</div><div class="roi-bar"><div class="roi-fill" style="width:45%"></div></div><div class="roi-val">R$ 350k</div></div>
+      <div class="roi-row"><div class="roi-label">Contrato com Lua de Papel (3 títulos, royalty 15%)</div><div class="roi-bar"><div class="roi-fill" style="width:55%"></div></div><div class="roi-val">R$ 500k</div></div>
+      <div class="roi-row"><div class="roi-label">BSE Portugal edição 2027 pré-vendido no encerramento</div><div class="roi-bar"><div class="roi-fill" style="width:70%"></div></div><div class="roi-val">R$ 800k</div></div>
+      <div class="roi-row"><div class="roi-label">Cobertura mídia PT+BR (equivalente advertising)</div><div class="roi-bar"><div class="roi-fill" style="width:40%"></div></div><div class="roi-val">R$ 400k</div></div>
+      <div class="roi-row"><div class="roi-label">Novos autores captados (Rosely filtra 10 PT para Imersão)</div><div class="roi-bar"><div class="roi-fill" style="width:30%"></div></div><div class="roi-val">R$ 200k</div></div>
+    </div>
+
+    <p style="margin-top:16px"><strong>Receita indireta projetada 12 meses:</strong> <strong>R$ 3,75 milhões</strong> · <strong>ROI consolidado 250%+ em 18 meses</strong>.</p>
+
+    <div class="quote-block">
+      O evento em Portugal paga o evento em Portugal em fluxo direto. Mas o valor estratégico real está em três coisas: marcar território antes que Sextante ou HarperCollins façam, capturar ICP lusófono para a Imersão (mercado 2x maior que só o BR), e abrir porta da Lua de Papel/Presença como editora parceira permanente em PT.
+      <cite>— Tese de investimento</cite>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- CRONOGRAMA -->
+<section>
+  <div class="container">
+    <div class="section-label">Cronograma · 12 meses de execução</div>
+    <h2>De <em>abril a outubro</em> · passo a passo.</h2>
+
+    <div class="timeline">
+      <div class="month">
+        <div class="month-label">ABR · 2026</div>
+        <div class="month-content">
+          <h5>Decisão e contrato · produtora local</h5>
+          <ul>
+            <li>Reunião interna Editora Gente · Rosely aprova cenário (recomendado: Médio, €415k)</li>
+            <li>RFP para 3 produtoras: <strong>DM Events · ADN Eventos · P21 Eventos</strong> — pedir key-in-hand completo</li>
+            <li>Primeiro contato oficial Câmara Municipal Óbidos (cultura@cm-obidos.pt)</li>
+            <li>Pré-reserva Royal Óbidos Evolutee para 15-17/10/2026 (único 5★ com capacidade)</li>
+            <li>Abrir conta bancária operacional em EUR</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">MAI · 2026</div>
+        <div class="month-content">
+          <h5>Lançamento IA Sem Pânico (BR) · anúncio PT</h5>
+          <ul>
+            <li>Lançamento "IA Sem Pânico" no Brasil (maio/2026 já confirmado)</li>
+            <li>Anúncio oficial do BSE Portugal no palco do lançamento BR</li>
+            <li>Abertura da lista VIP de interesse (Beacons/LP)</li>
+            <li>Fechamento do contrato com produtora PT</li>
+            <li>Contato com Lua de Papel (LeYa) para co-edição IA Sem Pânico PT</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">JUN · 2026</div>
+        <div class="month-content">
+          <h5>Curadoria FÓLIO + captação de patrocínio</h5>
+          <ul>
+            <li>Submissão da mesa Editora Gente para FÓLIO 2026 (deadline crítico)</li>
+            <li>Início de prospecção patrocínio master (€150k): TAP · Itaú Portugal · Hotmart · Latam · BCP</li>
+            <li>3 cotas secundárias (€40k cada): editoras parceiras · distribuidora · livraria</li>
+            <li>Contratação de Head de Vendas dedicado</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">JUL · 2026</div>
+        <div class="month-content">
+          <h5>Ingressos · campanha 1 · lista quente</h5>
+          <ul>
+            <li>Abertura venda antecipada lista VIP (ingresso com desconto 30%)</li>
+            <li>Campanha #1 no IG @roselyboschini (séries de reels · 3 por semana)</li>
+            <li>Colab com Luiza Trajano + Caito Maia + Paulo Vieira (já 3 reels gravados em bloco)</li>
+            <li>Confirmação de cachê José Rodrigues dos Santos (âncora PT)</li>
+            <li>Fechamento FÓLIO: confirmação da mesa oficial</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">AGO · 2026</div>
+        <div class="month-content">
+          <h5>Campanha de ingresso · onda 2</h5>
+          <ul>
+            <li>Abertura pública de ingressos · preços cheios</li>
+            <li>Campanha de aquisição paga (Meta Ads PT+BR · budget R$ 80k)</li>
+            <li>Press release para imprensa PT (Público · DN · Observador · PublishNews BR)</li>
+            <li>Welcome kit impresso enviado aos primeiros 50 compradores VIP</li>
+            <li>Confirmação de todos os palestrantes finais</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">SET · 2026</div>
+        <div class="month-content">
+          <h5>Produção final · marketing intenso</h5>
+          <ul>
+            <li>Montagem de conteúdo: roteiros de painéis · brief de palestrantes</li>
+            <li>Campanha diária no IG Rosely (40k pessoas já inscritas via waitlist)</li>
+            <li>Sessão de fotos institucional em Óbidos (pré-capa da edição)</li>
+            <li>Venda dos últimos 30 ingressos com campanha de urgência</li>
+            <li>Ativação BookTokers PT (pacote 6 influenciadores)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">OUT · 2026</div>
+        <div class="month-content">
+          <h5>Execução · 8-18 outubro FÓLIO · 15-17 BSE Portugal</h5>
+          <ul>
+            <li>Rosely chega a Lisboa 7 dias antes (10/10) · imersão no FÓLIO dias 11-14</li>
+            <li>15/10: receptivo + visita guiada + jantar de abertura Pousada do Castelo</li>
+            <li>16/10: dia pleno de masterclass + painéis + keynote Paulo Vieira</li>
+            <li>17/10: mentoria VIP + mesa FÓLIO + jantar gala de encerramento</li>
+            <li>18/10: pós-evento · café da manhã imprensa · transfer Lisboa</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="month">
+        <div class="month-label">NOV-DEZ · 2026</div>
+        <div class="month-content">
+          <h5>Pós-evento · conversão + próxima edição</h5>
+          <ul>
+            <li>Entrega de vídeo aftermovie + 30 reels para redes</li>
+            <li>Abertura Turma 18 Imersão Best-Seller com lead do evento</li>
+            <li>Anúncio BSE Portugal 2027 com pré-venda early-bird</li>
+            <li>Fechamento contratos editoriais com Lua de Papel/Presença</li>
+            <li>Relatório de impacto · ROI consolidado · decisão 2027</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- PARCEIROS -->
+<section>
+  <div class="container">
+    <div class="section-label">Parceiros · O ecossistema</div>
+    <h2>Quem precisa estar <em>na foto</em>.</h2>
+
+    <h3>Parceiros editoriais portugueses (imprescindíveis)</h3>
+    <div class="card-grid-3">
+      <div class="card"><h5>Lua de Papel (LeYa)</h5><p><strong>Chancela PT dedicada a não-ficção e desenvolvimento pessoal.</strong> Grupo multinacional PT+BR+Angola. Match perfeito para co-edição do catálogo da Gente em PT. <em>Primeiro alvo de parceria.</em></p></div>
+      <div class="card"><h5>Grupo Presença</h5><p>Já edita Augusto Cury em Portugal (~60 países). Casa tradicional de autoajuda. Segunda opção de co-edição. Referência de confiabilidade institucional.</p></div>
+      <div class="card"><h5>Plenitude Distribuidora</h5><p><strong>Já distribui Paulo Vieira em PT.</strong> Porta aberta imediata. Cobertura em Wook, Bertrand, FNAC. Parceiro logístico natural para o catálogo completo Editora Gente.</p></div>
+      <div class="card"><h5>Porto Editora / Wook</h5><p>Maior livraria online PT (9M+ títulos). Canal de varejo mais poderoso do país. Necessário para visibilidade digital do catálogo.</p></div>
+      <div class="card"><h5>Bertrand Círculo</h5><p>Maior rede de livrarias PT · Bertrand do Chiado é a livraria mais antiga do mundo em operação (Guinness). Obrigatório para lançamento físico com autor presente.</p></div>
+      <div class="card"><h5>FNAC Portugal</h5><p>Varejo grande com histórico de eventos de lançamento e palestras. Canal complementar Bertrand. Relevância para público 25-34 anos.</p></div>
+    </div>
+
+    <h3>Parceiros institucionais</h3>
+    <div class="card-grid-3">
+      <div class="card"><h5>Câmara Municipal de Óbidos</h5><p>Organizadora do FÓLIO. Gestão de venues públicos. Endosso institucional do município UNESCO. <strong>Contato: cultura@cm-obidos.pt</strong></p></div>
+      <div class="card"><h5>Turismo de Portugal</h5><p>Apoio institucional do FÓLIO. Pode facilitar cobertura de mídia, co-branding "Portugal Destino Literário".</p></div>
+      <div class="card"><h5>CBL · Câmara Brasileira do Livro</h5><p>Rosely é ex-presidente (2 mandatos). Ponte oficial Brasil-Portugal. Selo institucional da missão comercial brasileira.</p></div>
+      <div class="card"><h5>APEL (PT)</h5><p>Associação Portuguesa de Editores e Livreiros. Só associa entidades PT — mas parceria via produtora local é caminho. Selo de legitimidade no ecossistema editorial português.</p></div>
+      <div class="card"><h5>Brazilian Publishers (CBL)</h5><p>Programa de internacionalização do livro brasileiro. Fechou US$ 24 mi em 2025. Pode financiar parte da participação do FÓLIO.</p></div>
+      <div class="card"><h5>Febracis Portugal</h5><p>Empresa de Paulo Vieira em Lisboa. Ponte com ecossistema de coaching PT. Co-produção natural de conteúdo no evento.</p></div>
+    </div>
+
+    <h3>Palestrantes-âncora · para fechar agenda</h3>
+    <div class="two-col">
+      <div class="col">
+        <h4>Portugal · alvos top</h4>
+        <ul>
+          <li><strong>José Rodrigues dos Santos</strong> — 25+ romances, milhões de cópias, apresentador RTP (top PT)</li>
+          <li><strong>Margarida Rebelo Pinto</strong> — "Sei Lá" 130k+ cópias · público feminino 35+</li>
+          <li><strong>Nuno Markl</strong> — humor · rádio · TV · "Caderneta de Cromos"</li>
+          <li><strong>Afonso Cruz</strong> — ficção literária premiada · prestígio crítico</li>
+          <li><strong>Miguel Sousa Tavares</strong> — romance histórico · ícone senior</li>
+          <li><strong>João Magueijo</strong> — ciência best-seller · ponte intelectual</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Brasil · ecossistema Gente</h4>
+        <ul>
+          <li><strong>Paulo Vieira</strong> — já em PT via Febracis · obrigatório</li>
+          <li><strong>Augusto Cury</strong> — se disponível · edita pela Presença PT</li>
+          <li><strong>Leandro Karnal</strong> — ponte intelectual lusófona</li>
+          <li><strong>Mario Sergio Cortella</strong> — público corporativo executivo</li>
+          <li><strong>Padre Fábio de Melo</strong> — cachê top, mas alcance massivo PT</li>
+          <li><strong>Roberto Shinyashiki</strong> — lenda da editora · aparição simbólica</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>BookTokers portugueses · cobertura digital</h3>
+    <div class="card-grid-3">
+      <div class="card"><h5>Maria João Faria</h5><p>~40k TikTok · maior BookTok PT</p></div>
+      <div class="card"><h5>Beatriz Rosa "Sininho"</h5><p>~27k TikTok · pauta diversidade</p></div>
+      <div class="card"><h5>Íris Bicho</h5><p>~28k TikTok</p></div>
+      <div class="card"><h5>Marta Santos</h5><p>~20k TikTok</p></div>
+      <div class="card"><h5>Mariana Mousinho</h5><p>~17k TikTok · lifestyle leitor</p></div>
+      <div class="card"><h5>+ 1 BookTuber masculino</h5><p>Para equilibrar gênero · a mapear</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- JURÍDICO -->
+<section>
+  <div class="container">
+    <div class="section-label">Jurídico e fiscal · Como operar em PT sem dor</div>
+    <h2>A estrutura <em>leve</em>.</h2>
+    <p class="lead">Três opções possíveis para operar em Portugal. A recomendação firme é Opção A — operar via produtora local licenciada. Evita abertura de empresa, zera risco fiscal, acelera time-to-market. A Editora Gente licencia a marca "Best Seller Experience" para a produtora e recebe fee/royalty no Brasil.</p>
+
+    <div class="card-list">
+      <div class="card"><h5>Opção A · Parceria local (recomendada)</h5><p>Editora Gente licencia a marca para produtora portuguesa (DM, ADN ou P21). Produtora é operador fiscal · emite todas as NFs · lida com IVA 23% · paga palestrantes. Editora Gente recebe royalty/fee no Brasil via câmbio, contrato de prestação de serviço intelectual. <strong>Risco fiscal PT: zero. Setup: 2-3 semanas.</strong></p></div>
+      <div class="card"><h5>Opção B · Representante Fiscal em PT</h5><p>Nomear contabilista certificado PT como Representante Fiscal. Obter NIF de entidade estrangeira. Editora Gente opera direto, emite faturas, recolhe IVA, entrega declarações. Custo: €200-500/mês + €2-5k setup. Maior controle, maior overhead.</p></div>
+      <div class="card"><h5>Opção C · Constituir LDA em PT</h5><p>Abrir sociedade unipessoal (€200 custo · 1-2 semanas). Subsidiária da Editora Gente. Captação de patrocínio local e bilheteria fácil. <strong>Maior overhead contábil permanente</strong> — só faz sentido se a ambição for operação recorrente em PT (edições anuais).</p></div>
+    </div>
+
+    <div class="two-col">
+      <div class="col">
+        <h4>IVA 23% · regras básicas</h4>
+        <ul>
+          <li>Bilheteria de evento cultural: 23% (alguns casos 6% reduzido — verificar enquadramento junto a Finanças PT)</li>
+          <li>B2B com empresas PT com IVA: autoliquidação do destinatário</li>
+          <li>Participante BR com ingresso vendido no Brasil: NF brasileira pela Editora Gente</li>
+          <li>Participante PT/UE: fatura portuguesa com IVA, NIF obrigatório para dedução</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Palestrantes · retenções</h4>
+        <ul>
+          <li>Palestrante BR pago em PT: retenção 25% na fonte (taxa liberatória) sobre cachê bruto</li>
+          <li>Compensável via Tratado Brasil-Portugal para evitar dupla tributação</li>
+          <li>Palestrante PT: contrato serviços · IVA 23% · IRS 25% se pessoa singular</li>
+          <li>Solicitar sempre NIF do palestrante antes de fechar cachê</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- MERCADO PT -->
+<section>
+  <div class="container">
+    <div class="section-label">Mercado · Portugal em números</div>
+    <h2>Por que faz <em>sentido econômico</em>.</h2>
+
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-value">€217<sub>mi</sub></div><div class="stat-label">Faturamento editorial PT 2025 · +7,6%</div></div>
+      <div class="stat"><div class="stat-value">14,8<sub>mi</sub></div><div class="stat-label">Livros vendidos 2025 · +6,9%</div></div>
+      <div class="stat"><div class="stat-value">€14,66</div><div class="stat-label">Ticket médio do livro · ~R$ 90 (2x Brasil)</div></div>
+      <div class="stat"><div class="stat-value">76%</div><div class="stat-label">Portugueses leem 1+ livro/ano</div></div>
+      <div class="stat"><div class="stat-value">91%</div><div class="stat-label">Faixa 25-34 anos (core ICP Imersão)</div></div>
+      <div class="stat"><div class="stat-value">+5,9%</div><div class="stat-label">Crescimento autoajuda/desenvolvimento 2024</div></div>
+      <div class="stat"><div class="stat-value">58%</div><div class="stat-label">Compraram ao menos 1 livro em 2024</div></div>
+      <div class="stat"><div class="stat-value">€17,12</div><div class="stat-label">Preço médio não-ficção PT 2025</div></div>
+    </div>
+
+    <h3>Leitura estratégica</h3>
+    <p>Mercado pequeno em volume (5-6% do BR) mas premium em margem. Categoria autoajuda/desenvolvimento cresce acima da média (+5,9%). Faixa 25-34 lê 91% — ICP perfeito da Imersão. Distribuição 70% livrarias / 30% hipermercados (ao contrário do Brasil, onde Amazon domina). <strong>Ambiente propício para evento presencial premium.</strong></p>
+
+    <div class="quote-block">
+      Um evento de 220 pessoas em Óbidos com ticket médio €1.100 movimenta receita direta próxima de €240 mil. Isso é 0,1% do mercado editorial PT inteiro — numericamente tangível, estrategicamente dominante.
+      <cite>— Leitura de escala</cite>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="divider"></div></div>
+
+<!-- PRÓXIMOS PASSOS -->
+<section>
+  <div class="narrow">
+    <div class="section-label">Ação · Próximos 14 dias</div>
+    <h2>O que <em>começa</em> segunda-feira.</h2>
+
+    <div class="card-list">
+      <div class="card"><div class="card-num">01</div><h5>Decisão de cenário (nesta semana)</h5><p>Rosely aprova cenário. <strong>Recomendação firme: Médio · €415k</strong>. Primeira edição não deve correr risco de "econômico" (não comporta ancoragem com venues 5★ necessários para marca Gente). Premium é overkill para primeira — reserva pra edição 2027.</p></div>
+
+      <div class="card"><div class="card-num">02</div><h5>Pré-reserva Royal Óbidos Evolutee</h5><p>Prazo crítico: até <strong>15 de junho/2026</strong>. É o único 5★ com capacidade 300+ na região e vai esgotar com FÓLIO. Bloqueio de 120 quartos para 4 noites.</p></div>
+
+      <div class="card"><div class="card-num">03</div><h5>RFP para 3 produtoras portuguesas</h5><p>Envio simultâneo para DM Events, ADN Eventos e P21 Eventos. Pedir proposta key-in-hand completa em 15 dias. Escolher na primeira semana de maio.</p></div>
+
+      <div class="card"><div class="card-num">04</div><h5>Contato oficial Câmara Óbidos</h5><p>E-mail para <strong>cultura@cm-obidos.pt</strong> nos próximos 10 dias. Solicitar reunião institucional com Rosely (via Zoom ou presencial em junho quando ela for a Lisboa conhecer venues).</p></div>
+
+      <div class="card"><div class="card-num">05</div><h5>Lançamento "IA Sem Pânico" + anúncio BSE PT</h5><p>Quando lançar o livro em maio no Brasil, <strong>anunciar oficialmente no palco o BSE Portugal</strong>. Aproveitar o impulso midiático BR para abrir lista VIP. Lista de espera é ativo.</p></div>
+
+      <div class="card"><div class="card-num">06</div><h5>Viagem exploratória Rosely a Portugal (junho/2026)</h5><p>Rosely viaja 4-5 dias a Lisboa + Óbidos. Agenda: reunião Câmara Municipal, visita aos venues (Evolutee · Literary Man · Livraria Santiago · Pousada Castelo), reunião Lua de Papel/LeYa, reunião Presença, reunião Plenitude Distribuidora. <strong>Essa viagem fecha 70% das decisões.</strong></p></div>
+    </div>
+
+    <div class="quote-block">
+      Esse evento não é um evento. É o pé direito da Editora Gente em Portugal. O FÓLIO é o pretexto institucional · o BSE Portugal é a marca própria · o contrato com Lua de Papel é a herança permanente. Três em um movimento só · R$ 2,5 milhões.
+      <cite>— Tese final</cite>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="section-label" style="margin-bottom:24px">Fontes e contatos operacionais</div>
+    <h3 style="margin:0 0 32px">Plano preparado em 19 de abril de 2026 · Aeroporto de Salvador</h3>
+
+    <div class="sources-grid">
+      <a href="https://foliofestival.pt/" target="_blank" rel="noopener">FÓLIO Festival · site oficial</a>
+      <a href="https://www.cm-obidos.pt/viver/programacao-de-atividades/evento/folio-festival-literario-internacional" target="_blank" rel="noopener">FÓLIO · Câmara Municipal Óbidos</a>
+      <a href="https://turismo.obidos.pt/2025/10/20/folio-regressa-em-2026-sob-o-tema-para-alem-da-pele/" target="_blank" rel="noopener">FÓLIO 2026 · Para Além da Pele</a>
+      <a href="https://vilaliteraria.com/unesco/" target="_blank" rel="noopener">Óbidos · UNESCO Cidade Literária</a>
+      <a href="https://www.theliteraryman.pt/" target="_blank" rel="noopener">The Literary Man Óbidos Hotel</a>
+      <a href="https://www.royalobidos.com/meeting-events.html" target="_blank" rel="noopener">Royal Óbidos Evolutee · Eventos</a>
+      <a href="https://www.pousadasofportugal.com/pousadas/obidos/" target="_blank" rel="noopener">Pousada do Castelo de Óbidos</a>
+      <a href="https://vilaliteraria.com/livraria-de-santiago/" target="_blank" rel="noopener">Livraria de Santiago · Vila Literária</a>
+      <a href="https://www.ccb.pt/en/rooms-and-auditoriums/" target="_blank" rel="noopener">Centro Cultural de Belém</a>
+      <a href="https://gulbenkian.pt/fundacao/auditorios/grande-auditorio/" target="_blank" rel="noopener">Fundação Gulbenkian · Auditório</a>
+      <a href="https://cinemasaojorge.pt/cedencia-de-espacos/" target="_blank" rel="noopener">Cinema São Jorge · Lisboa</a>
+      <a href="https://www.casadacomida.pt/espacos/patio-da-gale-eventos/?lang=en" target="_blank" rel="noopener">Pátio da Galé · Lisboa</a>
+      <a href="https://adneventos.pt/en/" target="_blank" rel="noopener">ADN Eventos · Produtora PT</a>
+      <a href="https://www.dmevents.pt/" target="_blank" rel="noopener">DM Events · Produtora PT</a>
+      <a href="https://www.p21eventos.pt/" target="_blank" rel="noopener">P21 Eventos · Produtora PT</a>
+      <a href="https://www.apportugal.com/our-services/event-streaming/" target="_blank" rel="noopener">AP Portugal · Tradução + Streaming</a>
+      <a href="https://www.apel.pt/2025/12/19/feira-do-livro-de-lisboa-datas-para-2026-no-parque-eduardo-vii/" target="_blank" rel="noopener">Feira do Livro de Lisboa 2026</a>
+      <a href="https://www.leya.com/sobre-nos" target="_blank" rel="noopener">Grupo LeYa · Lua de Papel</a>
+      <a href="https://www.presenca.pt/blogs/autores/augusto-cury" target="_blank" rel="noopener">Editorial Presença · Augusto Cury</a>
+      <a href="https://www.bertrandeditora.pt/a-editora" target="_blank" rel="noopener">Bertrand Editora</a>
+      <a href="https://plenitudedistribuidora.pt/products/o-poder-da-autorresponsabilidade-ed-bolso-paulo-vieira" target="_blank" rel="noopener">Plenitude Distribuidora · Paulo Vieira PT</a>
+      <a href="https://www.wook.pt/autor/paulo-vieira/2151645" target="_blank" rel="noopener">Wook · Paulo Vieira em PT</a>
+      <a href="https://cnnportugal.iol.pt/livros/apelo/portugal-vendeu-quase-15-milhoes-de-livros-em-2025/20260122/6971d226d34e0ec52ec28e4d" target="_blank" rel="noopener">CNN PT · 14,8M livros em 2025</a>
+      <a href="https://www.publishnews.com.br/materias/2025/01/23/portugal-ve-faturamento-do-mercado-editorial-privado-crescer-88-em-2024" target="_blank" rel="noopener">PublishNews · Mercado PT +8,8%</a>
+      <a href="https://www.apel.pt/wp-content/uploads/2024/09/ESTUDO_H%C3%81BITOS%20DE%20COMPRA_E_LEITURA_DE_LIVROS_APEL_2024_EXT.pdf" target="_blank" rel="noopener">APEL · Hábitos de Leitura 2024 (PDF)</a>
+      <a href="https://roselyboschini.com.br/experience-2025/" target="_blank" rel="noopener">Best Seller Experience 2025 · LP</a>
+      <a href="https://roselyboschini.com.br/lp-best-seller-em-12-semanas/" target="_blank" rel="noopener">Imersão Best-Seller · LP</a>
+      <a href="https://exame.com/revista-exame/a-maquina-de-best-sellers/" target="_blank" rel="noopener">Exame · Máquina de Best-Sellers Gente</a>
+      <a href="https://www.bertrand.pt/autor/jose-rodrigues-dos-santos/2304" target="_blank" rel="noopener">José Rodrigues dos Santos · Bertrand</a>
+      <a href="https://www.instagram.com/roselyboschini/" target="_blank" rel="noopener">@roselyboschini · Instagram</a>
+      <a href="https://www.instagram.com/editoragente/" target="_blank" rel="noopener">@editoragente · Instagram</a>
+    </div>
+
+    <p style="margin-top:60px;text-align:center;color:var(--ink-soft);font-size:12px;letter-spacing:.15em;text-transform:uppercase">
+      Plano estratégico preparado para Patrick Suyti · Café com Rosely Boschini · 19 abril 2026
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
